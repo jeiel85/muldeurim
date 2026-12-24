@@ -93,8 +93,6 @@ class MainActivity : ComponentActivity() {
     override fun onDestroy() { sound.release(); super.onDestroy() }
 }
 
-private val WORDS = listOf("얼룩덜룩하던 천이 한 빛깔이 됐어요.", "빛깔은 천천히 스며들어요.", "여러 번 담가야 깊어져요.", "마르면 더 고와질 거예요.", "오늘도 한 필, 곱게 물들였어요.")
-
 private class Fly(var at: Offset, val speed: Offset, var life: Float, val size: Float, val beat: Float)
 
 @Composable
@@ -180,7 +178,7 @@ private fun Play(dyeing: Dyeing, sound: Sound, soundOn: Boolean, setSound: () ->
         AnimatedVisibility(finished, Modifier.align(if (wide) Alignment.CenterEnd else Alignment.BottomCenter).fillMaxWidth(if (wide) .42f else 1f), enter = slideInVertically { it / 2 } + fadeIn()) {
             Column(Modifier.verticalScroll(rememberScrollState()).padding(24.dp)) {
                 Text("${dyeing.dips}번 만에\n곱게 물들었어요", color = light.ink, fontSize = 30.sp, lineHeight = 40.sp, fontWeight = FontWeight.Bold)
-                Text(if (dyeing.dips <= vat.par) "더없이 고운 솜씨예요." else WORDS[vat.number % WORDS.size], Modifier.padding(top = 8.dp, bottom = 20.dp), color = light.ink, fontSize = 16.sp)
+                Text(if (dyeing.dips <= vat.par) "가장 적은 횟수예요." else "가장 적게는 ${vat.par}번이에요.", Modifier.padding(top = 8.dp, bottom = 20.dp), color = light.ink, fontSize = 16.sp)
                 Button(next, Modifier.widthIn(max = 360.dp).fillMaxWidth().height(56.dp), shape = RoundedCornerShape(28.dp), colors = ButtonDefaults.buttonColors(light.ink, light.ground)) { Text("다음 천으로", fontSize = 17.sp, fontWeight = FontWeight.Bold) }
             }
         }
