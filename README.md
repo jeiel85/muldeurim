@@ -1,6 +1,14 @@
-# 물들임 (가칭)
+<img src="docs/icon.webp" width="112" align="right" alt="물들임 아이콘">
+
+# 물들임 — 천 물들이기 퍼즐
 
 얼룩덜룩한 천을 왼쪽 위 귀퉁이부터 물감에 담가, 온 천을 한 빛깔로 물들이는 퍼즐입니다. 물들인 천은 모음에 남습니다.
+
+**[소개 페이지](https://jeiel85.github.io/muldeurim/)**
+
+| 영어 이름 | 장르 | 기기 | 기술 | 상태 |
+|---|---|---|---|---|
+| Muldeurim | 천 물들이기 퍼즐 | Android 8.0 이상 | Kotlin · Jetpack Compose | 소스 공개, Play 배포 미정 |
 
 ![물들이는 중, 완성, 물가, 모음](docs/screens.jpg)
 
